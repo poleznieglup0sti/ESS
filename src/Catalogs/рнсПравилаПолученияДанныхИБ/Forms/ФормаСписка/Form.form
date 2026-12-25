@@ -2632,10 +2632,10 @@
       <segments>СписокПравил.ВариантВыполнения</segments>
     </notDefaultUseAlwaysAttributes>
     <notDefaultUseAlwaysAttributes xsi:type="form:DataPath">
-      <segments>СписокПравил.Ссылка</segments>
+      <segments>СписокПравил.Код</segments>
     </notDefaultUseAlwaysAttributes>
     <notDefaultUseAlwaysAttributes xsi:type="form:DataPath">
-      <segments>СписокПравил.Код</segments>
+      <segments>СписокПравил.Ссылка</segments>
     </notDefaultUseAlwaysAttributes>
     <main>true</main>
     <extInfo xsi:type="form:DynamicListExtInfo">
